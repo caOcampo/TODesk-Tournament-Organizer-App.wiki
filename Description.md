@@ -42,7 +42,7 @@ Tournament organizers may use this software for free. However, they may choose t
 
 ## Design - Detailed Design
 
-    Modules:
+Modules:
 * Identification Menu
 * Manager Menu
 * Player Entry
@@ -78,7 +78,7 @@ The schedule consists of about 9 weeks of the semester meaning about 1.5 complet
 
 ## Dependencies
 
-    - Dependencies needed for work are some predetermined info, like player data and registration.
+Dependencies needed for work are some predetermined info, like player data and registration.
 
 
 
