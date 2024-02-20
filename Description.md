@@ -4,77 +4,82 @@ Authors:Jonathan Chen, Remi Ngo, Calvin Adrian Ocampo
 Date:2/19/24
 Status: Proposal
 
-# Concept Summary
+## Concept Summary
 
 TODesk is a comprehensive esports tournament organization tool designed to simplify and enhance the management of competitive gaming events. The platform offers a user-friendly interface for efficient player signups, allowing participants to easily register for upcoming tournaments. This software competes with other tournament tools such as Microsoft's Start.gg and Challonge.com. Organizers benefit from a streamlined tournament creation process, enabling them to set up and customize events with options for defining rules, player seeds, and scores.
 
 First, Tournament Organizers (Hereby refered to as TOs) may create a tournament, specifying what competitive format will be used. This includes double elimination round robin, and swiss pools. Players may login or create accounts, entering their personal information such as their name, gamertag, and recent rankings. After creating their account, they can register for listed tournaments. Optionally, a TO can register players to tournaments manually. Once all players have entered, TOs can seed the bracket, using player data to predict where each player should start in the tournament appropriately for their skill level. During a tournament, TOs can report game scores, advance players through a bracket, or disqualify players until the tournament is completed.
 
 
-# Audience/Customer
-The main demographic for this software is the esports industry.
+## Audience/Customer
+The main demographic for this software is the esports industry. Tournament organizers, players, and competitors can each find utility in TODesk.
+
+
+## Background
+
+In “Invitationals,” a common esports event in which top players are invited to the tournament, organizers usually already know an entrant’s information in advance. TODesk combines the format calculating power of other tournament software with the freedom of pen-and-paper brackets that many local TOs may already be used to.
+
+
+## Application Cost and Projected success (optional)
+
+Tournament organizers may use this software for free. However, they may choose to charge players for things such as registration fees, venue fees, and service fees. If a tournament is monetized in this way, we may take a cut to support our development.
+
+
+## Interface Mockups
+
+
+![GUI Interface](https://github.com/caOcampo/CS401-Group-6-Project-2/assets/144382760/78efccdc-2327-44b6-95ad-1759d16c7fda)
 
 
 
-Background
-
-    - any background information necessary to understand the project
+## Design - Use Case Diagram(s)  
 
 
-Application Cost and Projected success (optional)
-
-    - tell me what you will charge for this development or cost to customers.  Potentially describe any monetization schemes (like advertising or in-app purchases if a mobile application).
-
-
-
-Interface Mockups
-
-    (for projects that have a presentation layer/ GUI)
-
-
-
-
-Design - Use Case Diagram(s)  
-
-    for all the important use cases show use case diagrams
-
-
-
-Design - Detailed Design
-
-    Break down the design of the SW System into modules, give a system diagram.  Describe each module.
+![TODesk - Esports Utility - Design Chart](https://github.com/caOcampo/CS401-Group-6-Project-2/assets/144382760/ced43a08-f23c-4234-8cc9-98006917ee9a)
 
 
 
 
-Related Work
+## Design - Detailed Design
 
-    - research into similar products/projects.
-
-
-
-Frameworks/Services/Cloud/Backends
-
-    - Discuss any frameworks or services that may be used
-    - Discuss any cloud or backend services needed
-
+    Modules:
+* Identification Menu
+* Manager Menu
+* Player Entry
+* View past tournaments
+* Tournament initialization
+* Live Tournament Management Menu
 
 
-Testing
+## Related Work
 
-    - discuss how testing will be performed
-
-
-
-Schedule
-
-    - give overview of schedule
+* [Start.gg](https://www.start.gg/)
+* [Challonge.com](https://challonge.com/)
 
 
+## Frameworks/Services/Cloud/Backends
 
-Dependencies
+* Bracket Generation tools
+* Scoring and Result Tracking tools
+* Event Registration Platforms
+* Tournament Management Software
 
-    - list any necessary dependencies for this work to be completed. (i.e. collection of data, etc).
+
+## Testing
+
+Testing will be executed through IntelliJ.
+
+
+
+## Schedule
+
+The schedule consists of about 9 weeks of the semester meaning about 1.5 completed modules per week before the project is turned in.
+
+
+## Dependencies
+
+    - Dependencies needed for work are some predetermined info, like player data and registration.
+
 
 
 # Design Document
