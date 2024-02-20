@@ -2,16 +2,18 @@
 Design Document for TODesk
 Authors:Jonathan Chen, Remi Ngo, Calvin Adrian Ocampo
 Date:2/19/24
-Status: _________________
+Status: Proposal
 
-Concept Summary
+# Concept Summary
 
-- a few paragraphs on purpose of project
+TODesk is a comprehensive esports tournament organization tool designed to simplify and enhance the management of competitive gaming events. The platform offers a user-friendly interface for efficient player signups, allowing participants to easily register for upcoming tournaments. This software competes with other tournament tools such as Microsoft's Start.gg and Challonge.com. Organizers benefit from a streamlined tournament creation process, enabling them to set up and customize events with options for defining rules, player seeds, and scores.
+
+First, Tournament Organizers (Hereby refered to as TOs) may create a tournament, specifying what competitive format will be used. This includes double elimination round robin, and swiss pools. Players may login or create accounts, entering their personal information such as their name, gamertag, and recent rankings. After creating their account, they can register for listed tournaments. Optionally, a TO can register players to tournaments manually. Once all players have entered, TOs can seed the bracket, using player data to predict where each player should start in the tournament appropriately for their skill level. During a tournament, TOs can report game scores, advance players through a bracket, or disqualify players until the tournament is completed.
 
 
-Audience/Customer
+# Audience/Customer
+The main demographic for this software is the esports industry.
 
-    - demographics of intended audience or customer
 
 
 Background
