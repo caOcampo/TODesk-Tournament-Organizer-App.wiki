@@ -77,6 +77,6 @@ Dependencies
     - list any necessary dependencies for this work to be completed. (i.e. collection of data, etc).
 
 
-# DESIGN DOCUMENT 
+# Design Document
 
 [Design Document for TODesk.pdf](https://github.com/caOcampo/CS401-Group-6-Project-2/files/14343498/Design.Document.for.TODesk.pdf)
