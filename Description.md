@@ -27,7 +27,7 @@ Tournament organizers may use this software for free. However, they may choose t
 
 ## Interface Mockups
 
-![TODesk - Esports Utility - GUI Prototype](https://github.com/caOcampo/CS401-Group-6-Project-2/assets/144382760/43155f24-1e3a-46e6-bbb5-4d9e868644d2)
+![TODesk - Esports Utility - GUI Prototype (1)](https://github.com/caOcampo/CS401-Group-6-Project-2/assets/144382760/4ad1a925-caf7-495c-b213-4262eca67c49)
 
 
 ## Design - Use Case Diagram(s)  
