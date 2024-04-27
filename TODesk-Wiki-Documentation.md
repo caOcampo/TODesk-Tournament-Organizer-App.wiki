@@ -51,6 +51,8 @@ Follow Code Styling guidelines stipulated in class and in Google Styling guide f
 
 # ITEM 5: Collaboration
 
+[https://youtu.be/7EeeWeFX5AU](https://youtu.be/7EeeWeFX5AU)
+
 Create a YouTube video showing a Scrum/Agile focused team meeting --where everyone does a standup and ALSO there is a code review session. Turn in URL here.
 
 # ITEM 6: Functionality 
