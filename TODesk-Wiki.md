@@ -24,6 +24,9 @@ Calvin Adrian Ocampo
 ![Screenshot 2024-04-26 094637](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/23242f32-a26f-4eaf-a737-289a748ea289)
 
 
+[View Milestones Here](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/milestones)
+![Screenshot 2024-04-26 094948](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/dba67f89-6f1f-4b1c-a483-518291f5dd73)
+
 ## 1.G.1 - App Testing
 
 ## 1.G.2 - Database Testing
