@@ -1,6 +1,8 @@
 # 1.A - Team
-Remi Ngo -
+Remi Ngo
+
 Jonathan Chen
+
 Calvin Adrian Ocampo
 
 # 1.B - Design Document
