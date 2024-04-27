@@ -15,7 +15,7 @@ Calvin Adrian Ocampo
 ## 1.D - UML Class Hierarchy Diagram
 [TODesk - Esports Utility - UML CLASS.pdf](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/files/15136910/TODesk.-.Esports.Utility.-.UML.CLASS.pdf)
 
-## 1.E - JUnit Test Case Discussion
+## 1.E - JUnit Test Cases
 
 ## 1.F - Issues Tracking
 
@@ -27,6 +27,10 @@ Calvin Adrian Ocampo
 [View Milestones Here](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/milestones)
 ![Screenshot 2024-04-26 094948](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/dba67f89-6f1f-4b1c-a483-518291f5dd73)
 
-## 1.G.1 - App Testing
+## 1.G System Level Testing
 
-## 1.G.2 - Database Testing
+### 1.G.1 - App Testing
+
+### 1.G.2 - Database Testing
+
+
