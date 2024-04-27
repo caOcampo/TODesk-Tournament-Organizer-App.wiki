@@ -13,10 +13,10 @@ Calvin Adrian Ocampo
 # 1.D - UML Class Hierarchy Diagram
 [TODesk - Esports Utility - UML CLASS.pdf](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/files/15136910/TODesk.-.Esports.Utility.-.UML.CLASS.pdf)
 
-# 1.E JUnit Test Case Discussion
+# 1.E - JUnit Test Case Discussion
 
-# 1.F Issues Tracking
+# 1.F - Issues Tracking
 
-# 1.G.1 App Testing
+# 1.G.1 - App Testing
 
-# 1.G.2 Database Testing
+# 1.G.2 - Database Testing
