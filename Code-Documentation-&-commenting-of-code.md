@@ -1,3 +1,0 @@
-: You should host your JavaDoc in your GitHub repository’s /docs folder and create a GitHub Pages site from it (read details [here](https://github.blog/2016-08-22-publish-your-project-documentation-with-github-pages/)). Then post the Github Pages link inside your wiki in this section. Commenting should include:
-JavaDoc comments: before each class, before each class variable, before each method
-"In-code" comments: within each method to describe what is going on inside the methods
