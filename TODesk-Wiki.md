@@ -19,6 +19,7 @@ Calvin Adrian Ocampo
 
 ## 1.F - Issues Tracking
 
+[View Kanban Board Here](https://github.com/users/caOcampo/projects/4/views/4?sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=80160210)
 ![Screenshot 2024-04-26 094529](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/d9d5b2ac-d610-4f5e-9df9-083e475ac56d)
 ![Screenshot 2024-04-26 094637](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/23242f32-a26f-4eaf-a737-289a748ea289)
 
