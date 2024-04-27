@@ -1,7 +1,6 @@
 Design Document for TODesk
 Authors: Jonathan Chen, Remi Ngo, Calvin Adrian Ocampo
-Date: 2/19/24
-Status: Proposal
+
 
 Concept Summary
 
@@ -23,8 +22,7 @@ Application Cost and Projected Success
 Our main expense as a service would be using Google Firestore as a database to store player information and tournament archives. Tournament organizers may use this software for free. However, they may choose to charge players for things such as registration fees, venue fees, and service fees. If a tournament is monetized in this way, we may take a cut to support our development.
 
 Interface Mockups
-![image2](https://github.com/caOcampo/CS401-Group-6-Project-2/assets/93887942/6221cbce-b7d7-41fb-bed2-68bed010e8d4)
-
+[TODesk - Esports Utility - GUI Prototype.pdf](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/files/15136918/TODesk.-.Esports.Utility.-.GUI.Prototype.pdf)
 
 
 
