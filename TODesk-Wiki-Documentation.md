@@ -1,7 +1,7 @@
 # ITEM 1: Wiki Documentation on GitHub
 
-## ITEM1.A - Team
-Remi Ngo
+## ITEM1.A - Team 
+Remi Ngo : Worked on Tournament initialization and Account GUIs, Database, and Swiss Pool Bracket. 
 
 Jonathan Chen
 
