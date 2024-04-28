@@ -14,6 +14,8 @@ Link to the Updated Design Document
 
 ## ITEM1.C - Completion Discussion
 
+The TODesk project has the majority of its features completed. However, it misses a few features regarding tournament edit and generates. The group has made a few changes from the original approved Design Document regarding this.  
+
 ## ITEM1.D - UML Class Hierarchy Diagram
 [TODesk - Esports Utility - UML CLASS.pdf](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/files/15136910/TODesk.-.Esports.Utility.-.UML.CLASS.pdf)
 
@@ -53,9 +55,9 @@ Follow Code Styling guidelines stipulated in class and in Google Styling guide f
 
 # ITEM 5: Collaboration
 
+Youtube Video of our Scrum Stand-Up Meeting
 [https://youtu.be/7EeeWeFX5AU](https://youtu.be/7EeeWeFX5AU)
 
-Create a YouTube video showing a Scrum/Agile focused team meeting --where everyone does a standup and ALSO there is a code review session. Turn in URL here.
 
 # ITEM 6: Functionality 
 
