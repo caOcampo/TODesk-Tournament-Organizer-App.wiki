@@ -58,12 +58,14 @@ The TODesk project has the majority of its features completed. However, it misse
 ![Screenshot 2024-04-27 135807](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/3cae8bc2-9152-42ad-b586-9852e6239122)
 
 
-
-[https://youtu.be/JbBbl9alwWI](https://youtu.be/JbBbl9alwWI)
-
 ### ITEM1.G.2 - Database Testing
 
-[https://youtu.be/d8Y6JCE7QAU](https://youtu.be/d8Y6JCE7QAU)
+![Screenshot 2024-04-27 140133](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/4d1bc47a-57f2-4776-af62-85ddfafdd115)
+![Screenshot 2024-04-27 140223](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/2892cb83-233b-467d-97d0-53db8929423c)
+![Screenshot 2024-04-27 140238](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/ddba5202-438f-4dd7-873c-f377bc92d1d4)
+![Screenshot 2024-04-27 140254](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/70bd80c4-bf10-41c8-bbd1-eeb9c0beafcb)
+
+
 # ITEM 2: Code Documentation & commenting of code
 All classes have comments that comply with JavaDoc and can be viewed here.
 [https://caocampo.github.io/TODesk-Tournament-Organizer-App/](https://caocampo.github.io/TODesk-Tournament-Organizer-App/)
@@ -85,3 +87,6 @@ Youtube Video of our Scrum Stand-Up Meeting
 The application is fully functional except for the Double Elimination and Round Robin formats.
 
 # ITEM 7: Presentation
+
+[https://youtu.be/JbBbl9alwWI](https://youtu.be/JbBbl9alwWI)
+[https://youtu.be/d8Y6JCE7QAU](https://youtu.be/d8Y6JCE7QAU)
