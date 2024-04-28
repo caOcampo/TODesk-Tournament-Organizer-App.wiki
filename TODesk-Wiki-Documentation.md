@@ -7,7 +7,9 @@
 
 **Calvin Adrian Ocampo** :
 
-## ITEM1.B - Design Document
+## ITEM1.B - Design Document 
+
+Link to the Updated Design Document
 [https://docs.google.com/document/d/19shSF5li4nV4qqg1jd8pKiVzMmSZJYXBfULu7YJYkM8/edit](https://docs.google.com/document/d/19shSF5li4nV4qqg1jd8pKiVzMmSZJYXBfULu7YJYkM8/edit)
 
 ## ITEM1.C - Completion Discussion
