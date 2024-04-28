@@ -3,9 +3,9 @@
 ## ITEM1.A - Team 
 **Remi Ngo :** Remi worked on Tournament initialization and Account GUIs, Database, and Swiss Pool Bracket. This includes related Account Classes, Configuration and Settings Classes, Access Classes, and Swiss Bracket Classes.
 
-**Jonathan Chen** :
+**Jonathan Chen** : Jonathan worked on various navigation components, player editing & deletion, and Round Robin classes.
 
-**Calvin Adrian Ocampo** :
+**Calvin Adrian Ocampo** : Calvin worked on player placements/ordering and Double Elimination classes.
 
 
 
@@ -48,13 +48,11 @@ The TODesk project has the majority of its features completed. However, it misse
 
 
 # ITEM 2: Code Documentation & commenting of code
-
+All classes have comments that comply with JavaDoc and can be viewed here.
 [https://caocampo.github.io/TODesk-Tournament-Organizer-App/](https://caocampo.github.io/TODesk-Tournament-Organizer-App/)
 
 # ITEM 3:JUnit Testing Code
-
-Unit testing code for EVERY class in your project except for GUI classes. Testing should be as rigorous as the class allows. Points evaluations per class = 40 points/#classes in your project. See ITEM1.C for how to provide the required documentation.
-NOTE: System level testing is demonstrated in ITEM 7.B
+JUnit Testing is in GitHub repository.
 
 # ITEM 4: Code Styling
 
@@ -67,5 +65,6 @@ Youtube Video of our Scrum Stand-Up Meeting
 
 
 # ITEM 6: Functionality 
+The application is fully functional except for the Double Elimination and Round Robin formats.
 
 # ITEM 7: Presentation
