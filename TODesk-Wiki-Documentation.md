@@ -8,7 +8,7 @@
 **Calvin Adrian Ocampo** :
 
 ## ITEM1.B - Design Document
-[Design Document Here](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/wiki/Description)
+[https://docs.google.com/document/d/19shSF5li4nV4qqg1jd8pKiVzMmSZJYXBfULu7YJYkM8/edit](https://docs.google.com/document/d/19shSF5li4nV4qqg1jd8pKiVzMmSZJYXBfULu7YJYkM8/edit)
 
 ## ITEM1.C - Completion Discussion
 
