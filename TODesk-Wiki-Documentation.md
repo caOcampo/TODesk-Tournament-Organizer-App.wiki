@@ -44,9 +44,11 @@ The TODesk project has the majority of its features completed. However, it misse
 
 ### ITEM1.G.1 - App Testing
 
+[https://youtu.be/JbBbl9alwWI](https://youtu.be/JbBbl9alwWI)
+
 ### ITEM1.G.2 - Database Testing
 
-
+[https://youtu.be/d8Y6JCE7QAU](https://youtu.be/d8Y6JCE7QAU)
 # ITEM 2: Code Documentation & commenting of code
 All classes have comments that comply with JavaDoc and can be viewed here.
 [https://caocampo.github.io/TODesk-Tournament-Organizer-App/](https://caocampo.github.io/TODesk-Tournament-Organizer-App/)
