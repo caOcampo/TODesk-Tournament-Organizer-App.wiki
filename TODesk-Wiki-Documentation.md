@@ -20,8 +20,9 @@ Link to the Updated Design Document
 
 The TODesk project has the majority of its features completed. However, it misses a few features regarding tournament edit and generates. The group has made a few changes from the original approved Design Document regarding this.  
 
-![Screenshot 2024-04-27 062552](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/7114c4d0-682d-483a-9bea-19517c2881db)
-![Screenshot 2024-04-27 062622](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/79ac1ced-f091-4712-9f19-c5c27adcd9c3)
+![Screenshot 2024-04-27 062552](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/8b21fb24-612c-4e67-be1c-59a8938a7821)
+![Screenshot 2024-04-27 062622](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/eff70e0b-8945-49eb-82ce-ac8745bc95e6)
+
 
 
 ## ITEM1.D - UML Class Hierarchy Diagram
