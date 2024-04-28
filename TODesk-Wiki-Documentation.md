@@ -88,5 +88,8 @@ The application is fully functional except for the Double Elimination and Round 
 
 # ITEM 7: Presentation
 
+App
 [https://youtu.be/JbBbl9alwWI](https://youtu.be/JbBbl9alwWI)
+
+Database
 [https://youtu.be/d8Y6JCE7QAU](https://youtu.be/d8Y6JCE7QAU)
