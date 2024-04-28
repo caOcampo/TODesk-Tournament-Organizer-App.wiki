@@ -42,7 +42,7 @@ Our main expense as a service would be using Google Firestore as a database to s
 
 
 
-Design - Detailed Design
+## Design - Detailed Design
 Modules:
 Start Menu
 Manager Menu
@@ -57,13 +57,13 @@ Live Tournament Management Menu
 
 
 
-Related Work:
+## Related Work:
 [Start.gg](http://start.gg/)
 [Challonge.com](https://challonge.com/)
 https://github.com/topics/tournament-bracket 
 
 
-Frameworks/Services/Cloud/Backends:
+## Frameworks/Services/Cloud/Backends:
 
 Bracket Generation tools
 Scoring and Result Tracking tools
@@ -73,17 +73,17 @@ Google Firebase
 Android Studio
 
 
-Testing:
+## Testing:
 
  Testing will be executed through IntelliJ.
 Travis Ci (TBD)
 	
 
-Schedule:
+## Schedule:
 
 The schedule consists of about 9 weeks of the semester meaning about 1.5 completed modules per week before the project is turned in.
 
 
-Dependencies:
+## Dependencies:
 
 Dependencies needed for work are some predetermined  information such as tournament formatting and configuration for initialization. However, player data and entries can be modified or added post-configuration.
