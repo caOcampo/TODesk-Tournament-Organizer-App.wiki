@@ -7,14 +7,20 @@
 
 **Calvin Adrian Ocampo** :
 
+
+
 ## ITEM1.B - Design Document 
 
 Link to the Updated Design Document
 [https://docs.google.com/document/d/19shSF5li4nV4qqg1jd8pKiVzMmSZJYXBfULu7YJYkM8/edit](https://docs.google.com/document/d/19shSF5li4nV4qqg1jd8pKiVzMmSZJYXBfULu7YJYkM8/edit)
 
+
+
 ## ITEM1.C - Completion Discussion
 
 The TODesk project has the majority of its features completed. However, it misses a few features regarding tournament edit and generates. The group has made a few changes from the original approved Design Document regarding this.  
+
+
 
 ## ITEM1.D - UML Class Hierarchy Diagram
 [TODesk - Esports Utility - UML CLASS.pdf](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/files/15136910/TODesk.-.Esports.Utility.-.UML.CLASS.pdf)
