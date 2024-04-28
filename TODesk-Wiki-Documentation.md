@@ -75,7 +75,8 @@ JUnit Testing is in GitHub repository.
 
 # ITEM 4: Code Styling
 
-Follow Code Styling guidelines stipulated in class and in Google Styling guide for Java
+This project follows the Google Styling guide for Java.
+[https://google.github.io/styleguide/javaguide.html](https://google.github.io/styleguide/javaguide.html)
 
 # ITEM 5: Collaboration
 
