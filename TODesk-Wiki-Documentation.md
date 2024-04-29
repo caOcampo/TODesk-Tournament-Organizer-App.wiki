@@ -23,6 +23,8 @@ The TODesk project has the majority of its features completed. However, it misse
 Major Changes:
 * Edit Mode for updating the tournament progression has been removed. The tournament features can still be edited by the tournament organizer. 
 
+### Final Kanban Board:
+
 ![Screenshot 2024-04-27 062552](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/8b21fb24-612c-4e67-be1c-59a8938a7821)
 ![Screenshot 2024-04-27 062622](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/eff70e0b-8945-49eb-82ce-ac8745bc95e6)
 
