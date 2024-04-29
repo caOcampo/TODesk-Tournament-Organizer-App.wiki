@@ -43,7 +43,6 @@ The TODesk project has the majority of its features completed. However, it misse
 
 ![Screenshot 2024-04-26 094948](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/dba67f89-6f1f-4b1c-a483-518291f5dd73)
 ![Screenshot 2024-04-27 063344](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/52eac652-aa5c-4533-a7bc-9528eaff044c)
-![Screenshot 2024-04-27 063404](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/0fe39d2a-e9ba-435f-b674-46ac27c55d26)
 ![Screenshot 2024-04-28 143909](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/f857c8f8-30fe-41e6-97b9-ea8f01f334af)
 
 
