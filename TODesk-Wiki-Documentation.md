@@ -26,7 +26,9 @@ The TODesk project has the majority of its features completed. However, it misse
 
 
 ## ITEM1.D - UML Class Hierarchy Diagram
-[TODesk - Esports Utility - UML CLASS.pdf](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/files/15136910/TODesk.-.Esports.Utility.-.UML.CLASS.pdf)
+
+![TODesk - Esports Utility - UML CLASS](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/aa139a00-f6ad-4e47-a1c2-d1157ee5d07f)
+
 
 ## ITEM1.E - JUnit Test Cases
 
