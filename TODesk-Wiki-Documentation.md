@@ -5,7 +5,7 @@
 # ITEM 1: Wiki Documentation on GitHub
 
 ## ITEM1.A - Team 
-**Remi Ngo :** Remi worked on Tournament initialization and Account GUIs, Database, and Swiss Pool Bracket. This includes related Account Classes, Configuration and Settings Classes, Adding/Deleting Player and Profiling, Access Classes, and Swiss Bracket Classes.
+**Remi Ngo :** Remi worked on Tournament initialization and Account GUIs, Database, and Swiss Pool Bracket. This includes related Account Classes, Configuration and Settings Classes, Adding/Deleting Player and Profiling, Access Classes, and Swiss Bracket Classes. She has also added functionality of navigation buttons.
 
 **Jonathan Chen** : Jonathan worked on various navigation components, player editing & deletion, and Round Robin classes.
 
