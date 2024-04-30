@@ -97,7 +97,7 @@ Youtube Video of our Scrum Stand-Up Meeting
 
 
 # ITEM 6: Functionality 
-The application is fully functional except for the Double Elimination and Round Robin formats.
+The application is fully functional except for the edit feature to update the scores of the tournament mode.
 
 # ITEM 7: Presentation
 
