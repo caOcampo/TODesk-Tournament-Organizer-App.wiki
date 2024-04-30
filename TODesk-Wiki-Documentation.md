@@ -1,3 +1,7 @@
+
+![326221588-8c23b95d-0f73-4c91-b81c-80a23e0aeecd](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/1bb26191-1b50-4939-9da3-7a9a18663847)
+
+
 # ITEM 1: Wiki Documentation on GitHub
 
 ## ITEM1.A - Team 
