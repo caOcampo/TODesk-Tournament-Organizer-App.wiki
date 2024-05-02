@@ -110,6 +110,7 @@ The application is fully functional except for the edit feature to update the sc
 
 App
 [https://youtu.be/JbBbl9alwWI](https://youtu.be/JbBbl9alwWI)
+(Updated Link) [https://youtu.be/fIDNEFMw5os](https://youtu.be/fIDNEFMw5os)
 
 Database
 [https://youtu.be/d8Y6JCE7QAU](https://youtu.be/d8Y6JCE7QAU)
