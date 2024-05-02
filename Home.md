@@ -89,6 +89,10 @@ Major Changes:
 All classes have comments that comply with JavaDoc and can be viewed here.
 [https://caocampo.github.io/TODesk-Tournament-Organizer-App/](https://caocampo.github.io/TODesk-Tournament-Organizer-App/)
 
+There are missing classes in the Javadoc with this error upon generating attempts:
+![Screenshot 2024-05-02 150823](https://github.com/caOcampo/TODesk-Tournament-Organizer-App/assets/144382760/820836d1-a3ba-4f58-9bb4-0e75a8eaf036)
+
+
 # ITEM 3:JUnit Testing Code
 JUnit Testing is in GitHub repository.
 
